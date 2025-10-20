@@ -4,29 +4,41 @@
 [![Python Version](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-An interactive command-line game for fetching, rating, and collecting Chuck Norris jokes from the [Chuck Norris API](https://api.chucknorris.io/). Rate jokes, build your collection, and compete for high scores!
+An interactive **Math + Chuck Norris Joke Game** that fetches jokes from the [Chuck Norris API](https://api.chucknorris.io/). Solve math problems correctly to earn hilarious Chuck Norris jokes as rewards!
 
-## 🎮 Game Features
+## 🧮 Game Features
 
-- 🎲 **Random Mode**: Rate random jokes and build your score
-- 🎯 **Category Challenge**: Test your humor with category-specific jokes
-- 🔍 **Search Adventure**: Discover jokes by mystery themes
-- ⭐ **Rating System**: Rate jokes 1-5 stars and earn points
-- 💾 **Favorites Collection**: Save your highest-rated jokes
-- 🏆 **Score Tracking**: Compete for the highest score
-- 📊 **Statistics**: Track your game progress
-
-## 🕹️ Quick Start - Play the Game!
+- **Math Problems**: Addition, subtraction, multiplication, and division
+- **Joke Rewards**: Earn Chuck Norris jokes for correct answers
+- **Score Tracking**: 10 points per correct answer
+- **Accuracy Stats**: Track your math performance
+- **Joke Collection**: Save all earned jokes to files
+- **Easy Exit**: Type 'q' or 'quit' at any prompt to exit## 🕹️ Quick Start - Play the Math Game!
 
 ```bash
-# Start the interactive game
-python -m src.main game
+# Start the interactive math game (easiest!)
+python -m src
 
-# Or jump into specific game modes
-python -m src.main game random     # Random joke rating
-python -m src.main game category   # Category challenge
-python -m src.main game search     # Search adventure
-python -m src.main game favorites  # View saved jokes
+# Or use launcher scripts
+python chuck.py
+./chuck
+
+# Direct game command
+python -m src game math
+```
+
+**Example gameplay:**
+
+```
+Welcome to the Math + Chuck Norris Joke game!
+Type 'q' or 'quit' to exit at any prompt.
+
+What is 15 + 23?
+Your answer: 38
+🎉 Correct! Here's your Chuck Norris joke reward:
+
+🤠 Chuck Norris Joke:
+Chuck Norris can divide by zero.
 ```
 
 ## Features

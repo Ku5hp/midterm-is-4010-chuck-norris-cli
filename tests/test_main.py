@@ -78,10 +78,12 @@ def test_save_command(mock_api, tmp_path):
             saved_joke = json.load(f)
             assert saved_joke == MOCK_JOKE
 
-def test_main_without_command(capsys):
-    """Test running without a command shows help."""
+@patch('builtins.input')
+def test_main_without_command(mock_input, capsys):
+    """Test running without a command starts the game."""
+    mock_input.return_value = "6"  # Exit game
+    
     with patch.object(sys, 'argv', ['chuck']):
-        with pytest.raises(SystemExit):
-            main()
+        main()
         captured = capsys.readouterr()
-        assert "usage:" in captured.out
+        assert "Welcome to the Math + Chuck Norris Joke game!" in captured.out

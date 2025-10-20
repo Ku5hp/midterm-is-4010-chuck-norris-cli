@@ -2,16 +2,16 @@
 
 ## Project Overview
 
-An interactive command-line game that interacts with the Chuck Norris API to fetch, rate, and collect jokes. Users can play different game modes, rate jokes to earn points, save favorites, and compete for high scores. The project includes both game functionality and traditional CLI commands.
+An interactive **Math + Chuck Norris Joke Game** that combines math problem-solving with humor rewards. Users solve randomly generated math problems (addition, subtraction, multiplication, division) and earn Chuck Norris jokes as rewards for correct answers. The project includes both the math game and traditional CLI joke commands.
 
 ## Game Features
 
-- **Interactive Game Modes**: Random mode, category challenge, search adventure
-- **Rating System**: Rate jokes 1-5 stars and earn points
-- **Favorites Collection**: Save highly-rated jokes to your collection
-- **Score Tracking**: Build up your score and compete for high scores
-- **Statistics**: Track your progress and see your game stats
-- **File Export**: Save your favorite jokes to JSON files
+- **Math Problem Generation**: Randomly generated arithmetic questions
+- **Joke Rewards**: Earn Chuck Norris jokes for correct answers
+- **Score System**: 10 points per correct answer
+- **Accuracy Tracking**: Monitor performance with statistics
+- **Joke Collection**: Save earned jokes to JSON files
+- **Easy Exit**: Type 'q' or 'quit' to exit anytime
 
 ## API Integration
 
@@ -27,13 +27,10 @@ An interactive command-line game that interacts with the Chuck Norris API to fet
 
 ### Game Commands
 
-- `chuck game` - Start interactive game menu
-- `chuck game random` - Play random joke rating mode (5 jokes)
-- `chuck game category` - Play category challenge mode
-- `chuck game search` - Play search adventure mode
-- `chuck game favorites` - View saved favorite jokes
-
-### Traditional CLI Commands
+- `chuck` or `chuck game` - Start interactive math game menu
+- `chuck game math` - Play math game (solve problems to earn jokes)
+- `chuck game jokes` - View earned jokes collection
+- `chuck game stats` - View game statistics and accuracy### Traditional CLI Commands
 
 - `chuck random` - Get a random Chuck Norris joke
 - `chuck categories` - List all available joke categories
