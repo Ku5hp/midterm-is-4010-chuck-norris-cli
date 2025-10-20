@@ -1,18 +1,44 @@
-# Chuck Norris Jokes CLI
+# Chuck Norris Jokes CLI Game 🤠
 
 ![Tests](https://github.com/Ku5hp/midterm-is-4010-chuck-norris-cli/workflows/Tests/badge.svg)
 [![Python Version](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-A command-line interface for fetching, searching, and managing Chuck Norris jokes from the [Chuck Norris API](https://api.chucknorris.io/).
+An interactive command-line game for fetching, rating, and collecting Chuck Norris jokes from the [Chuck Norris API](https://api.chucknorris.io/). Rate jokes, build your collection, and compete for high scores!
+
+## 🎮 Game Features
+
+- 🎲 **Random Mode**: Rate random jokes and build your score
+- 🎯 **Category Challenge**: Test your humor with category-specific jokes
+- 🔍 **Search Adventure**: Discover jokes by mystery themes
+- ⭐ **Rating System**: Rate jokes 1-5 stars and earn points
+- 💾 **Favorites Collection**: Save your highest-rated jokes
+- 🏆 **Score Tracking**: Compete for the highest score
+- 📊 **Statistics**: Track your game progress
+
+## 🕹️ Quick Start - Play the Game!
+
+```bash
+# Start the interactive game
+python -m src.main game
+
+# Or jump into specific game modes
+python -m src.main game random     # Random joke rating
+python -m src.main game category   # Category challenge
+python -m src.main game search     # Search adventure
+python -m src.main game favorites  # View saved jokes
+```
 
 ## Features
 
-- 🎲 Get random Chuck Norris jokes
+- � **Interactive Game Modes** with scoring and favorites
+- �🎲 Get random Chuck Norris jokes
 - 📝 List all available joke categories
 - 🎯 Get jokes from specific categories
 - 🔍 Search for jokes by keyword
-- 💾 Save jokes to files for later
+- ⭐ Rate jokes and build your score
+- 💾 Save favorite jokes to your collection
+- 🏆 Track statistics and compete for high scores
 
 ## Installation
 
@@ -30,13 +56,40 @@ A command-line interface for fetching, searching, and managing Chuck Norris joke
 
 ## Usage
 
-Run the CLI using Python's module syntax:
+### 🎮 Game Mode (Recommended!)
+
+Start the interactive game:
 
 ```bash
-python -m src.main [command] [options]
+python -m src.main game
 ```
 
-Available commands:
+This opens an interactive menu where you can:
+
+- Play different game modes
+- Rate jokes and earn points
+- Save your favorites
+- View your statistics
+
+### 🎯 Direct Game Commands
+
+```bash
+# Play random joke rating game (5 jokes)
+python -m src.main game random
+
+# Challenge yourself with category-specific jokes
+python -m src.main game category
+
+# Go on a search adventure with mystery themes
+python -m src.main game search
+
+# View your saved favorite jokes
+python -m src.main game favorites
+```
+
+### 📋 Original CLI Commands
+
+For quick one-off joke fetching:
 
 - Get a random joke:
 
